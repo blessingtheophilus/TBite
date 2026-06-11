@@ -22,7 +22,7 @@ This project showcases a clean, responsive mobile-first design system utilizing 
 
 ## 🎨 Design System
 
-We have constructed a premium, modern aesthetic using the following color palette:
+I have constructed a premium, modern aesthetic using the following color palette:
 * **Moonlight Grey** (`#F3F4F6`): Sleek background canvas and subtle card borders.
 * **Mocha Mousse** (`#A47864`): Primary warm cozy branding, interactive elements, and headers.
 * **Ethereal Blue** (`#5CA6CE`): Accent active states, notification badges, and inventory highlights.
@@ -44,32 +44,6 @@ tbite/
 ├── app.js       # App State management, cart operations, scaler calculations, and local storage bindings
 └── README.md    # Documentation and setup guide
 ```
-
----
-
-## 🚀 Setup & Running Instructions
-
-Since this is a lightweight frontend application running entirely on native browser features, it requires no compilation or build steps.
-
-### Method 1: Local Development Server (Recommended)
-Running a local development server ensures proper file loading and standard web browser features.
-
-1. Navigate to the project folder:
-   ```bash
-   cd C:\Users\user\.gemini\antigravity\scratch\tbite
-   ```
-2. Start a simple HTTP server using Node.js:
-   ```bash
-   npx serve .
-   ```
-   Or if you prefer Python:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Open `http://localhost:3000` (or `http://localhost:8000`) in your browser.
-
-### Method 2: Direct File Execution
-Simply double-click the [index.html](file:///C:/Users/user/.gemini/antigravity/scratch/tbite/index.html) file to launch it directly in any modern web browser.
 
 ---
 
